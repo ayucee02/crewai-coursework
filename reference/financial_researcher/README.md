@@ -1,54 +1,60 @@
-# FinancialResearcher Crew
+# Financial Researcher — Multi-Agent AI System
 
-Welcome to the FinancialResearcher Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+A multi-agent financial research workflow built using CrewAI as part of Ed Donner's Agentic AI coursework.
 
-## Installation
+## Overview
 
-Ensure you have Python >=3.10 <3.14 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+The Financial Researcher project demonstrates how multiple specialized AI agents can collaborate to conduct research, analyze information, and generate structured financial research reports.
 
-First, if you haven't already, install uv:
+## Multi-Agent Workflow
 
-```bash
-pip install uv
-```
+The system uses specialized agents with distinct responsibilities:
 
-Next, navigate to your project directory and install the dependencies:
+- **Researcher:** Gathers relevant information and performs research.
+- **Analyst:** Examines the collected information and identifies insights.
+- **Reporting:** Organizes findings into a structured research report.
 
-(Optional) Lock the dependencies and install them by using the CLI command:
-```bash
-crewai install
-```
-### Customizing
+*Refer to the original agent and task configurations for the exact roles and responsibilities.*
 
-**Add your `OPENAI_API_KEY` into the `.env` file**
+## Technologies
 
-- Modify `src/financial_researcher/config/agents.yaml` to define your agents
-- Modify `src/financial_researcher/config/tasks.yaml` to define your tasks
-- Modify `src/financial_researcher/crew.py` to add your own logic, tools and specific args
-- Modify `src/financial_researcher/main.py` to add custom inputs for your agents and tasks
+- Python
+- CrewAI
+- Large Language Models (LLMs)
+- YAML
+- Gemini API (development configuration, where applicable)
+
+## Project Structure
+
+- `src/`: Application source code
+- `config/agents.yaml`: Agent configurations
+- `config/tasks.yaml`: Task definitions
+- `crew.py`: Crew orchestration
+- `main.py`: Application entry point
 
 ## Running the Project
 
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+1. Install the required dependencies.
+2. Configure the required API credentials in a local `.env` file.
+3. Navigate to the project directory.
+4. Run:
 
 ```bash
-$ crewai run
+crewai run
 ```
 
-This command initializes the financial_researcher Crew, assembling the agents and assigning them tasks as defined in your configuration.
+Check the project configuration for the exact provider and required environment variables.
 
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
+## Learning Outcomes
 
-## Understanding Your Crew
+- Understanding multi-agent collaboration
+- Defining specialized agent roles
+- Configuring tasks and workflows
+- Coordinating research and analysis
+- Generating structured reports
 
-The financial_researcher Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
+## Attribution
 
-## Support
+Based on the Financial Researcher reference implementation from [Ed Donner's Agentic AI course repository](https://github.com/ed-donner/agents/tree/main/3_crewai/reference/financial_researcher).
 
-For support, questions, or feedback regarding the FinancialResearcher Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+This documentation describes the coursework reference implementation and does not imply that every component was independently developed.
