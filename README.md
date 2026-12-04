@@ -1,4 +1,8 @@
 # CrewAI — Agentic AI Coursework
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent%20AI-black?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning%20%26%20Completed-success?style=for-the-badge)
 
 A collection of hands-on projects and exercises exploring **Agentic AI, multi-agent systems, and autonomous AI workflows** using CrewAI and Python.
 
@@ -12,13 +16,14 @@ The CrewAI module focuses on designing AI agents that collaborate to solve compl
 
 The repository includes several projects and exercises, such as:
 
-### 1. Financial Researcher
+### 1. [Financial Researcher](reference/financial_researcher/README.md)
+
 A multi-agent research workflow designed to investigate financial topics, gather information, and generate structured research reports.
 
-### 2. Debate System
+### 2. [Debate System](reference/debate/README.md)
 A multi-agent debate workflow exploring how AI agents can take different positions, exchange arguments, and develop structured conclusions.
 
-### 3. Engineering Team AI
+### 3. [Engineering Team AI](reference/engineering_team/README.md)
 A collaborative multi-agent system in which specialized agents contribute to software engineering tasks and coordinate their work.
 
 ### 4. Additional Coursework
