@@ -1,65 +1,107 @@
-# Welcome to CrewAI week!
+# CrewAI — Agentic AI Coursework
 
-## Installing Crew
+A collection of hands-on projects and exercises exploring **Agentic AI, multi-agent systems, and autonomous AI workflows** using CrewAI and Python.
 
-__Windows users: be sure to have installed the MS Build Tools per initial setup instructions otherwise you’ll get a complex error involving chroma when you install crewai. Here are [instructions](https://chatgpt.com/share/67b0b762-327c-8012-b809-b4ec3b9e7be0). A student also mentioned that [these instructions](https://github.com/bycloudai/InstallVSBuildToolsWindows) might be helpful for people on Windows 11.__
+This repository contains coursework completed while following **Ed Donner's Agentic AI course**, including practical implementations, reference projects, and community contributions.
 
-To start, run this command in the project root (agents):
+## About the Course
 
-`uv tool list`
+The CrewAI module focuses on designing AI agents that collaborate to solve complex problems through task delegation, role-based execution, and multi-agent orchestration.
 
-To see the tools you have installed in your environment. If you have the crewai tool, then uninstall it with:
+## Projects and Implementations
 
-`uv tool uninstall crewai`
+The repository includes several projects and exercises, such as:
 
-Now install crewai, and if you use this then you will have EXACTLY the same version as me:
+### 1. Financial Researcher
+A multi-agent research workflow designed to investigate financial topics, gather information, and generate structured research reports.
 
-`uv tool install crewai==1.14.4`
+### 2. Debate System
+A multi-agent debate workflow exploring how AI agents can take different positions, exchange arguments, and develop structured conclusions.
 
-And then do `uv tool list` to confirm you have CrewAI 1.14.4!
+### 3. Engineering Team AI
+A collaborative multi-agent system in which specialized agents contribute to software engineering tasks and coordinate their work.
 
-If you want, you could use the latest version (just don't pin to 1.14.4) but then you might encounter changes - CrewAI does sometimes make breaking changes.
+### 4. Additional Coursework
+Other examples and exercises covering research agents, coding agents, stock analysis, agent configuration, and task orchestration.
 
-If you'd like to use Coding Agents to help with CrewAI, then here are instructions:  
+## Technologies and Tools
 
-1. Install node if you don't have it on your system:
-https://nodejs.org/en/download
+- Python
+- CrewAI
+- Large Language Models (LLMs)
+- Gemini API (used in my development setup)
+- YAML for agent and task configuration
+- UV for Python dependency management
+- Git and GitHub
+- Docker for selected coding workflows
 
-2. Run this command:  
-`npx skills add crewaiinc/skills`
+## Repository Structure
 
-## How to work together
+```text
+crewai-coursework/
+│
+├── coursework/
+│   └── Practical coursework and exercises
+│
+├── reference/
+│   └── Reference implementations and projects
+│
+├── community_contributions/
+│   └── Community-submitted projects
+│
+├── .gitignore
+└── README.md
+```
 
-See CrewAI docs here: https://docs.crewai.com/en/introduction
+## Key Concepts Explored
 
-My projects are all in this directory:
+- Multi-agent systems and orchestration
+- Agent roles, goals, and backstories
+- Task delegation and execution
+- Sequential and hierarchical workflows
+- Collaborative problem-solving
+- Tool integration and LLM-powered applications
+- Autonomous research and report generation
 
-`agents/3_crewai/reference/`
+## Getting Started
 
-You should create your versions in:
+### Prerequisites
 
-`agents/3_crewai/coursework`
+- Python (check individual project configuration for version requirements)
+- UV package manager
+- CrewAI
+- API credentials required by the selected project
 
-And copy across prompts from the reference implementation to save time.
+### Setup
 
-## Creating a CrewAI project
+1. Clone this repository:
 
-From the `3_crewai` directory:
+```bash
+git clone https://github.com/ayucee02/crewai-coursework.git
+cd crewai-coursework
+```
 
-`crewai create crew [project_name]`
+2. Navigate to the project you want to run.
 
-## Community Contributions
+3. Install the dependencies using the instructions in that project's README.
 
-It would be great to see your PRs in community_contributions! But please trim back the projects - make them concise.
+4. Configure the required API credentials using environment variables in a local `.env` file.
 
-## Docker for the coding crews
+**Important:** Never commit API keys, passwords, or private credentials to GitHub.
 
-Two of the reference crews, `coder` and `engineering_team`, run the code their agents write inside a Docker container, so anything generated stays sandboxed away from your machine. To run those two projects you'll need Docker installed and running first (the other crews don't need it).
+## Learning Resources and Attribution
 
-Install Docker Desktop here, then start it so the Docker engine is running before you `crewai run`:
+This repository is based on coursework and reference material from:
 
-https://www.docker.com/products/docker-desktop/
+- **Course:** Ed Donner — Agentic AI
+- **Original repository:** [ed-donner/agents](https://github.com/ed-donner/agents)
+- **Framework:** [CrewAI](https://www.crewai.com/)
+- **Documentation:** [CrewAI Documentation](https://docs.crewai.com/)
 
-On Linux, use Docker Desktop for Linux from that page, or install Docker Engine directly: https://docs.docker.com/engine/install/
+The original course materials, reference implementations, and community contributions retain their respective authorship. This repository is maintained as a personal learning record and portfolio reference.
 
-The first run downloads the container image, so give it a minute the first time.
+---
+
+**Author:** Ayushi  
+**Institution:** Indian Institute of Technology Delhi (IIT Delhi)  
+**Area of Interest:** Artificial Intelligence, Machine Learning, Agentic AI and Multi-Agent Systems
