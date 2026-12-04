@@ -1,54 +1,69 @@
-# Debate Crew
+# Debate System — Multi-Agent AI Workflow
 
-Welcome to the Debate Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+A multi-agent debate system developed using CrewAI as part of Ed Donner's Agentic AI coursework.
 
-## Installation
+## Overview
 
-Ensure you have Python >=3.10 <3.14 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+This project explores how AI agents can simulate structured debates by presenting opposing arguments and evaluating their strengths to reach a final decision.
 
-First, if you haven't already, install uv:
+## Agent Architecture
 
-```bash
-pip install uv
-```
+The system consists of two specialized agent roles:
 
-Next, navigate to your project directory and install the dependencies:
+### 1. Debater
+- Generates arguments in favor of a given motion.
+- Generates arguments opposing the same motion.
+- Produces concise and persuasive arguments.
 
-(Optional) Lock the dependencies and install them by using the CLI command:
-```bash
-crewai install
-```
-### Customizing
+### 2. Judge
+- Reviews the arguments presented.
+- Evaluates the strength of each position.
+- Determines which side presents the more convincing case.
 
-**Add your `OPENAI_API_KEY` into the `.env` file**
+## Workflow
 
-- Modify `src/debate/config/agents.yaml` to define your agents
-- Modify `src/debate/config/tasks.yaml` to define your tasks
-- Modify `src/debate/crew.py` to add your own logic, tools and specific args
-- Modify `src/debate/main.py` to add custom inputs for your agents and tasks
+1. A debate motion is provided as input.
+2. The debater generates an argument supporting the motion.
+3. The debater generates an opposing argument.
+4. The judge evaluates both arguments.
+5. A final decision is generated with an explanation.
+
+## Technologies
+
+- Python
+- CrewAI
+- Large Language Models (LLMs)
+- YAML
+- UV package manager
+
+## Project Structure
+
+- `src/debate/config/agents.yaml`: Agent roles and configurations.
+- `src/debate/config/tasks.yaml`: Debate task definitions.
+- `src/debate/crew.py`: Crew orchestration.
+- `src/debate/main.py`: Application entry point.
 
 ## Running the Project
 
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+1. Install the project dependencies.
+2. Configure the required LLM provider credentials.
+3. Navigate to the project directory.
+4. Execute:
 
 ```bash
-$ crewai run
+crewai run
 ```
 
-This command initializes the debate Crew, assembling the agents and assigning them tasks as defined in your configuration.
+## Learning Outcomes
 
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
+- Designing role-based AI agents.
+- Creating opposing arguments using LLMs.
+- Managing task dependencies.
+- Evaluating AI-generated arguments.
+- Building structured multi-agent workflows.
 
-## Understanding Your Crew
+## Attribution
 
-The debate Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
+Based on the Debate reference implementation from [Ed Donner's Agentic AI course repository](https://github.com/ed-donner/agents/tree/main/3_crewai/reference/debate).
 
-## Support
-
-For support, questions, or feedback regarding the Debate Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+This documentation describes the original coursework implementation and its architecture.
