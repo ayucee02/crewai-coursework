@@ -1,54 +1,85 @@
-# EngineeringTeam Crew
+# Engineering Team AI — Multi-Agent Software Engineering
 
-Welcome to the EngineeringTeam Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+A collaborative multi-agent software engineering workflow built using CrewAI as part of Ed Donner's Agentic AI coursework.
 
-## Installation
+## Overview
 
-Ensure you have Python >=3.10 <3.14 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+The Engineering Team project demonstrates how multiple specialized AI agents can collaborate to design, implement, build, and test software applications.
 
-First, if you haven't already, install uv:
+Instead of relying on a single AI agent, the system distributes engineering responsibilities across specialized agents.
 
-```bash
-pip install uv
-```
+## Agent Architecture
 
-Next, navigate to your project directory and install the dependencies:
+### 1. Engineering Lead
+- Analyzes high-level software requirements.
+- Designs the overall system architecture.
+- Defines modules, classes, and function signatures.
+- Delegates implementation tasks to specialized engineers.
 
-(Optional) Lock the dependencies and install them by using the CLI command:
-```bash
-crewai install
-```
-### Customizing
+### 2. Backend Engineer
+- Implements backend Python functionality.
+- Develops code according to the engineering design.
+- Uses sandbox tools to write and check code.
 
-**Add your `OPENAI_API_KEY` into the `.env` file**
+### 3. Frontend Engineer
+- Develops a Gradio-based user interface.
+- Integrates the frontend with backend functionality.
+- Validates that the interface can be constructed.
 
-- Modify `src/engineering_team/config/agents.yaml` to define your agents
-- Modify `src/engineering_team/config/tasks.yaml` to define your tasks
-- Modify `src/engineering_team/crew.py` to add your own logic, tools and specific args
-- Modify `src/engineering_team/main.py` to add custom inputs for your agents and tasks
+### 4. Test Engineer
+- Writes unit tests using Python's unittest framework.
+- Tests backend functionality.
+- Identifies and fixes defects.
+
+## Workflow
+
+1. Receive high-level software requirements.
+2. Engineering Lead prepares the system design.
+3. Backend Engineer implements the backend.
+4. Frontend Engineer builds the Gradio interface.
+5. Test Engineer writes and executes unit tests.
+6. The team validates the resulting application.
+
+## Technologies
+
+- Python
+- CrewAI
+- Large Language Models (LLMs)
+- Gradio
+- YAML
+- UV package manager
+- Docker and sandboxed execution workflows
+
+## Project Structure
+
+- `src/engineering_team/config/agents.yaml`: Agent definitions.
+- `src/engineering_team/config/tasks.yaml`: Task configurations.
+- `src/engineering_team/crew.py`: Crew orchestration.
+- `src/engineering_team/main.py`: Application entry point.
 
 ## Running the Project
 
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+1. Install the required dependencies.
+2. Ensure Docker is running if required by the configured execution workflow.
+3. Configure the required LLM provider credentials.
+4. Navigate to the project directory.
+5. Run:
 
 ```bash
-$ crewai run
+crewai run
 ```
 
-This command initializes the engineering_team Crew, assembling the agents and assigning them tasks as defined in your configuration.
+## Learning Outcomes
 
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
+- Multi-agent task delegation.
+- Software architecture and system design.
+- Coordinating specialized AI agents.
+- Backend and frontend development workflows.
+- Automated testing and validation.
+- Collaborative software engineering using autonomous agents.
 
-## Understanding Your Crew
+## Attribution
 
-The engineering_team Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
+Based on the Engineering Team reference implementation from [Ed Donner's Agentic AI course repository](https://github.com/ed-donner/agents/tree/main/3_crewai/reference/engineering_team).
 
-## Support
-
-For support, questions, or feedback regarding the EngineeringTeam Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+This documentation describes the coursework reference implementation and its architecture.
