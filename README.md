@@ -19,6 +19,9 @@ The repository includes several projects and exercises, such as:
 ### 1. [Financial Researcher](https://github.com/ayucee02/Financial-Research-AI/blob/main/README.md)
 
 A multi-agent research workflow designed to investigate financial topics, gather information, and generate structured research reports.
+**Tech Stack:** Python, CrewAI, Google Gemini, Serper, Streamlit
+
+**[🚀 Live Demo](https://financial-research-ai-kdxhpzvnd5dzgxhtavg2ka.streamlit.app/) | [📂 Source Code](https://github.com/ayucee02/crewai-coursework/tree/main/reference/financial_researcher)**
 
 ### 2. [Debate System](https://github.com/ayucee02/AI-Debate-Arena/blob/main/README.md)
 A multi-agent debate workflow exploring how AI agents can take different positions, exchange arguments, and develop structured conclusions.
