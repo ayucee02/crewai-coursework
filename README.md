@@ -16,7 +16,7 @@ The CrewAI module focuses on designing AI agents that collaborate to solve compl
 
 The repository includes several projects and exercises, such as:
 
-### 1. https://github.com/ayucee02/Financial-Research-AI/blob/main/README.md
+### 1. [Financial Researcher](https://github.com/ayucee02/Financial-Research-AI/blob/main/README.md)
 
 A multi-agent research workflow designed to investigate financial topics, gather information, and generate structured research reports.
 
