@@ -26,6 +26,8 @@ A multi-agent research workflow designed to investigate financial topics, gather
 ### 2. [Debate System](https://github.com/ayucee02/AI-Debate-Arena/blob/main/README.md)
 A multi-agent debate workflow exploring how AI agents can take different positions, exchange arguments, and develop structured conclusions.
 
+**[🚀 Live Demo](https://ai-debate-arena-kmmkzvvnbinvqumgdnpq89.streamlit.app/?embed=true) | [📂 Source Code](https://github.com/ayucee02/AI-Debate-Arena/blob/main/README.md)**
+
 ### 3. [Engineering Team AI](reference/engineering_team/README.md)
 A collaborative multi-agent system in which specialized agents contribute to software engineering tasks and coordinate their work.
 
