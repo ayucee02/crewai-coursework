@@ -42,18 +42,49 @@ frontend_task:
     - code_task
     - design_task
 
+
 test_task:
   description: >
-    Write unit tests for the backend module, in a single test file, using the stdlib `unittest` module.
-    Do not write tests for app.py (the gradio frontend).
-    Fix any errors in the backend code so that the unit tests pass.
+    Write unit tests for the backend module in a single Python test file
+    named test_unit.py, using the standard library unittest module.
+
+    Do not write tests for app.py (the Gradio frontend).
+
+    Use your sandbox tools to write the test file and execute it using
+    the Run Sandbox Python File tool.
+
+    Fix any errors in the backend code so that all unit tests pass.
     Keep working until all unit tests pass.
-    If you change any backend code, ensure that the unit tests pass and that the gradio app in app.py will still work.
-    Avoid making any changes that might break the gradio app in app.py.
+
+    If you change any backend code, ensure that the unit tests pass
+    and that the Gradio app in app.py will still work.
+
+    Avoid making changes that might break app.py.
+
+    After executing the tests, create a separate Markdown report
+    named test_summary.md.
+
+    The report must include:
+    - Overview of the tests performed.
+    - Total number of tests executed.
+    - Number of tests passed.
+    - Number of tests failed.
+    - Any errors encountered and how they were fixed.
+    - Final test execution status.
+
+    Do not put Python test code inside test_summary.md.
+    It must contain only a human-readable Markdown report.
+
   expected_output: >
-    A single test file that can be run to test the backend module.
-    IMPORTANT: Use your sandbox tools to write and run the unit tests.
-    Output a summary of the results of the unit tests.
+    Two separate files:
+    1. sandbox/test_unit.py containing executable unittest code.
+    2. sandbox/test_summary.md containing a Markdown test report
+    with actual test execution results.
+
+    Both files must be written using sandbox tools.
+    The test report must reflect the actual execution results,
+    not assumed or invented results.
+
   agent: test_engineer
   context:
     - code_task
