@@ -1,0 +1,7 @@
+Holding social media platforms legally responsible for user-generated misinformation is a cure far more dangerous than the disease. 
+
+To enforce liability, platforms would have to aggressively censor content, creating an impossible bottleneck of truth verification. Who decides what is "misinformation"? Giving tech monopolies or governments the legal authority to police truth destroys the foundational principle of a free and open internet. It incentivizes rampant over-censorship, where platforms preemptively silence controversial, novel, or dissenting opinions simply to avoid ruinous lawsuits. 
+
+Furthermore, treating tech platforms as traditional publishers fundamentally misunderstands the scale of the digital age. Billions of pieces of content are uploaded daily; imposing publisher liability forces these platforms to become heavy-handed arbiters of global discourse, destroying user privacy and stifling free expression. 
+
+The solution to bad speech is more speech, not corporate censorship backed by the threat of state punishment. We must protect open dialogue and place the burden of media literacy on users, rather than handing unelected tech executives the legal power to rewrite the boundaries of free speech.

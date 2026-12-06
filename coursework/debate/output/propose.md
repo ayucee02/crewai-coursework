@@ -1,0 +1,5 @@
+Social media platforms must be held legally and financially responsible for the misinformation they amplify, because their entire business model is built on profiting from outrage and engagement, regardless of truth. 
+
+These tech giants are not passive bulletin boards; they are active publishers utilizing sophisticated, proprietary algorithms designed to promote sensational, viral falsehoods because they generate the most clicks and ad revenue. When a traditional publisher prints libelous or dangerous content, they are held accountable for the harm it causes. Social media companies should be no different. 
+
+By granting them total immunity, we allow multi-trillion-dollar corporations to outsource the catastrophic real-world consequences of fake news—from undermined elections to public health crises—onto society while keeping 100% of the profits. Holding them responsible isn't an attack on free speech; it is a vital incentive to force these platforms to fix their broken algorithms and prioritize public safety over algorithmic addiction.
